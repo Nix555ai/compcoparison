@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compcoparison"
+version = "0.1.0"
+description = "Rules-first compensation comparison engine with AI-assisted interpretation schemas."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Comp Comparison Team" }]
+license = { text = "Proprietary" }
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+include = ["compcoparison*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
